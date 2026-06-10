@@ -1,0 +1,17 @@
+bookdown::gitbook:
+  css: style.css
+  split_by: chapter
+  config:
+    toc:
+      before: |
+        <li><a href="./">📘 Kalkulus – Kelompok 2</a></li>
+      after: |
+        <li><a href="https://bookdown.org" target="blank">Built with bookdown</a></li>
+    toolbar:
+      position: fixed
+    sharing:
+      github: no
+      facebook: no
+      twitter: no
+bookdown::pdf_book:
+  latex_engine: xelatex

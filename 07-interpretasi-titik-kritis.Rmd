@@ -1,0 +1,106 @@
+# Interpretasi Perilaku Fungsi di Sekitar Titik Kritis
+
+## Definisi
+
+**Interpretasi perilaku fungsi** adalah proses memahami bagaimana nilai output fungsi berubah saat input $x$ mendekati suatu titik kritis.
+
+Ini bukan hanya soal *"berapa nilai limitnya"*, tetapi juga *bagaimana* fungsi bertingkah laku di sekitar titik tersebut:
+
+- Apakah output **stabil**?
+- Apakah output **meledak** (tak hingga)?
+- Apakah output **berubah arah**?
+- Apakah output **tidak konsisten**?
+
+---
+
+## Jenis-Jenis Perilaku Fungsi di Titik Kritis
+
+### 1. Perilaku Stabil (Limit Hingga)
+
+**Definisi:** Fungsi mendekati satu nilai tertentu dari kiri dan kanan saat $x$ mendekati titik kritis.
+
+**Contoh:**
+
+$$\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$$
+
+**Penyelesaian:**
+
+Substitusi langsung menghasilkan $\frac{0}{0}$ → tak tentu.
+
+Faktorisasi:
+$$\frac{(x-2)(x+2)}{x-2} = x + 2 \quad (x \neq 2)$$
+
+Substitusi $x = 2$: $2 + 2 = 4$
+
+$$\lim_{x \to 2} \frac{x^2 - 4}{x - 2} = 4$$
+
+**Interpretasi:**
+
+- Meskipun fungsi **tidak terdefinisi** di $x = 2$, output dari kiri dan kanan mendekati angka yang **sama**
+- Fungsi **stabil** di sekitar titik itu
+- Grafik terlihat seperti garis lurus dengan **lubang kecil** di $x = 2$
+
+---
+
+### 2. Perilaku Meledak (Limit Tak Hingga)
+
+**Definisi:** Fungsi menghasilkan output yang membesar tanpa batas (positif atau negatif) saat $x$ mendekati titik kritis.
+
+**Contoh:**
+
+$$\lim_{x \to 0^+} \frac{1}{x}$$
+
+**Penyelesaian:**
+
+Substitusi langsung: $\frac{1}{0}$ → tidak terdefinisi.
+
+Coba nilai mendekati 0 dari kanan:
+
+| $x$     | $f(x) = \frac{1}{x}$ |
+|---------|----------------------|
+| 0,1     | 10                   |
+| 0,01    | 100                  |
+| 0,001   | 1000                 |
+
+Output → $+\infty$
+
+**Interpretasi:**
+
+- Fungsi **tidak stabil** di sekitar titik kritis
+- Output "terbang" ke arah tak hingga
+- Grafik **menanjak tajam** saat mendekati titik dari kanan
+- Terbentuk **asimtot tegak** di $x = 0$
+
+---
+
+### 3. Perilaku Tidak Konsisten (Limit Tidak Ada)
+
+**Definisi:** Fungsi mendekati dua nilai berbeda dari kiri dan kanan saat $x$ mendekati titik kritis.
+
+**Contoh:**
+
+$$f(x) = \begin{cases} 1 & x < 0 \\ 2 & x \geq 0 \end{cases}$$
+
+**Analisis:**
+
+- $\lim_{x \to 0^-} f(x) = 1$
+- $\lim_{x \to 0^+} f(x) = 2$
+
+Karena limit kiri $\neq$ limit kanan → **limit tidak ada**.
+
+**Interpretasi:**
+
+- Saat $x$ mendekati 0 dari kiri, nilai fungsi mendekati **1**
+- Saat $x$ mendekati 0 dari kanan, nilai fungsi mendekati **2**
+- Karena kedua nilai berbeda, limit fungsi di $x = 0$ **tidak ada**
+- Grafik mengalami **lompatan (jump discontinuity)** pada titik tersebut
+
+---
+
+## Ringkasan Perbandingan
+
+| Jenis Perilaku | Ciri Limit | Tampilan Grafik | Contoh |
+|----------------|------------|-----------------|--------|
+| **Stabil** | Limit kiri = limit kanan = $L$ | Garis dengan lubang | $\frac{x^2-4}{x-2}$ di $x=2$ |
+| **Meledak** | Limit $\to \pm\infty$ | Asimtot tegak | $\frac{1}{x}$ di $x=0$ |
+| **Tidak Konsisten** | Limit kiri $\neq$ limit kanan | Grafik melompat | Fungsi piecewise di $x=0$ |

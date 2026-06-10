@@ -1,0 +1,55 @@
+# Konsep Dasar Limit Fungsi
+
+## Definisi
+
+**Limit fungsi** adalah nilai yang didekati oleh $f(x)$ ketika $x$ mendekati suatu titik $c$.
+
+Dinotasikan sebagai:
+
+$$\lim_{x \to c} f(x) = L$$
+
+Artinya: saat $x$ semakin mendekati $c$, nilai $f(x)$ semakin mendekati $L$.
+
+> **Penting:** Limit berkaitan dengan nilai yang **didekati**, bukan nilai fungsi di titik itu sendiri.
+
+---
+
+## Syarat Limit Ada
+
+Limit $\lim_{x \to c} f(x) = L$ ada jika dan hanya jika:
+
+$$\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = L \quad (L \in \mathbb{R})$$
+
+Artinya, limit kiri dan limit kanan harus **sama** dan menghasilkan bilangan real.
+
+---
+
+## Jenis-Jenis Limit
+
+### a. Limit Kiri
+
+Nilai yang didekati $f(x)$ saat $x$ mendekati $c$ **dari sebelah kiri** ($x < c$):
+
+$$\lim_{x \to c^-} f(x)$$
+
+### b. Limit Kanan
+
+Nilai yang didekati $f(x)$ saat $x$ mendekati $c$ **dari sebelah kanan** ($x > c$):
+
+$$\lim_{x \to c^+} f(x)$$
+
+### c. Limit Tak Hingga
+
+Nilai limit saat $x$ mendekati tak hingga:
+
+$$\lim_{x \to \infty} f(x)$$
+
+---
+
+## Limit Tidak Ada
+
+Limit $\lim_{x \to c} f(x)$ **tidak ada** jika:
+
+$$\lim_{x \to c^-} f(x) \neq \lim_{x \to c^+} f(x)$$
+
+atau hasilnya bukan bilangan real (misalnya $\pm\infty$).

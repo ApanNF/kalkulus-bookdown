@@ -1,0 +1,205 @@
+# Model Fungsi
+
+## Definisi Model Fungsi
+
+**Model fungsi** adalah hubungan antara variabel input ($x$) dan output ($y$) yang dinyatakan dalam bentuk persamaan matematika.
+
+Secara sederhana, konsep dasar model fungsi bekerja seperti berikut:
+
+$$\text{Input} \xrightarrow{\text{Proses}} \text{Output}$$
+
+**Contoh:**
+
+Misalnya ada fungsi $y = 2x + 3$. Artinya:
+
+- Angka $x$ dimasukkan sebagai input
+- Diproses dengan rumus $2x + 3$
+- Hasilnya adalah $y$ sebagai output
+
+---
+
+## Fungsi Linear
+
+### Definisi
+
+Fungsi linear adalah fungsi yang memiliki pangkat tertinggi variabel $x$ sama dengan 1. Grafiknya berbentuk **garis lurus**.
+
+### Bentuk Umum
+
+$$f(x) = ax + b$$
+
+Keterangan:
+
+- $a$ = koefisien (syarat: $a \neq 0$)
+- $b$ = konstanta
+- $x$ = variabel
+
+### Cara Menggambar Grafik Fungsi Linear
+
+1. Tentukan **domain** (nilai $x$ yang diperbolehkan)
+2. Tentukan **kodomain** (hitung nilai $y$ untuk setiap $x$)
+3. Tentukan **range** (himpunan nilai $y$ yang dihasilkan)
+
+---
+
+### Contoh Soal 1
+
+**Tentukan grafik dari fungsi $y = 2x - 3$; $x > 2$; $x \leq 6$**
+
+**Penyelesaian:**
+
+**Langkah 1 – Menentukan Domain**
+
+Diketahui $x > 2$ dan $x \leq 6$, sehingga $D(f) = \{3, 4, 5, 6\}$
+
+**Langkah 2 – Menentukan Kodomain**
+
+| $x$ | $y = 2x - 3$ |
+|-----|--------------|
+| 3   | 3            |
+| 4   | 5            |
+| 5   | 7            |
+| 6   | 9            |
+
+**Langkah 3 – Menentukan Range**
+
+$$R(f) = \{(3,3),\,(4,5),\,(5,7),\,(6,9)\}$$
+
+---
+
+### Contoh Soal 2
+
+**Tentukan grafik dari $y = x + 1$; $-2 \leq x \leq 2$**
+
+**Penyelesaian:**
+
+Domain: $D(f) = \{-2, -1, 0, 1, 2\}$
+
+| $x$  | $y = x + 1$ |
+|------|-------------|
+| $-2$ | $-1$        |
+| $-1$ | $0$         |
+| $0$  | $1$         |
+| $1$  | $2$         |
+| $2$  | $3$         |
+
+Range:
+$$R(f) = \{(-2,-1),\,(-1,0),\,(0,1),\,(1,2),\,(2,3)\}$$
+
+---
+
+## Fungsi Kuadrat
+
+### Definisi
+
+Fungsi kuadrat adalah suatu persamaan dari variabel yang mempunyai **pangkat tertinggi 2**, dan garisnya membentuk **kurva parabola**.
+
+> Dalam kehidupan nyata, bentuk parabola dapat kita temukan pada Gateway Arch di St. Louis dan Sydney Harbour Bridge.
+
+### Bentuk Umum
+
+$$f(x) = ax^2 + bx + c \quad \text{atau} \quad y = ax^2 + bx + c$$
+
+### Sifat Grafik Fungsi Kuadrat
+
+| Kondisi | Bentuk Grafik |
+|---------|---------------|
+| $a > 0$ | Parabola terbuka ke **atas** (titik puncak minimum) |
+| $a < 0$ | Parabola terbuka ke **bawah** (titik puncak maksimum) |
+
+Sumbu simetri: $x = -\dfrac{b}{2a}$
+
+### Titik Puncak
+
+Fungsi kuadrat memiliki titik puncak $(x_p, y_p)$ dengan:
+
+$$x_p = -\frac{b}{2a}$$
+
+$$y_p = -\frac{b^2 - 4ac}{4a}$$
+
+---
+
+### Contoh Soal 1
+
+**Tentukan grafik dan titik puncak dari fungsi $y = x^2 - 9$**
+
+**Penyelesaian:**
+
+Identifikasi: $a = 1$, $b = 0$, $c = -9$
+
+**Titik Puncak:**
+
+$$x_p = -\frac{b}{2a} = -\frac{0}{2(1)} = 0$$
+
+$$y_p = -\frac{b^2 - 4ac}{4a} = -\frac{(0)^2 - 4(1)(-9)}{4(1)} = -\frac{36}{4} = -9$$
+
+Titik puncak: $(0, -9)$
+
+**Titik potong sumbu $x$ (syarat $y = 0$):**
+
+$$x^2 - 9 = 0 \implies (x-3)(x+3) = 0 \implies x = 3 \text{ atau } x = -3$$
+
+Titik potong sumbu $X$: $(3, 0)$ dan $(-3, 0)$
+
+**Titik potong sumbu $y$ (syarat $x = 0$):**
+
+$$y = 0^2 - 9 = -9 \implies \text{titik } (0, -9)$$
+
+**Tabel Koordinat:**
+
+| $x$  | $y = x^2 - 9$ |
+|------|----------------|
+| $-3$ | $0$            |
+| $-2$ | $-5$           |
+| $-1$ | $-8$           |
+| $0$  | $-9$           |
+| $1$  | $-8$           |
+| $2$  | $-5$           |
+| $3$  | $0$            |
+
+---
+
+## Fungsi Eksponensial Sederhana
+
+### Definisi
+
+Fungsi eksponensial adalah fungsi yang **variabelnya berada pada pangkat**.
+
+### Bentuk Umum
+
+$$F(x) = a^x \quad (a > 0,\; a \neq 1)$$
+
+### Jenis Grafik
+
+| Kondisi | Perilaku Grafik | Nama |
+|---------|-----------------|------|
+| $a > 1$ | Naik ke kanan | Pertumbuhan eksponensial |
+| $0 < a < 1$ | Turun ke kanan | Peluruhan eksponensial |
+
+---
+
+### Contoh Soal 1 – Pertumbuhan ($a > 1$)
+
+**Diketahui $F(x) = 2^x$. Tentukan nilai fungsi untuk $x = 0, 1, 2, 3, 4$.**
+
+$$f(0) = 2^0 = 1$$
+$$f(1) = 2^1 = 2$$
+$$f(2) = 2^2 = 4$$
+$$f(3) = 2^3 = 8$$
+$$f(4) = 2^4 = 16$$
+
+Grafik naik ke kanan → **pertumbuhan eksponensial**.
+
+---
+
+### Contoh Soal 2 – Peluruhan ($0 < a < 1$)
+
+**Diketahui $F(x) = 32\left(\dfrac{1}{2}\right)^x$. Tentukan nilai fungsi untuk $x = 0, 1, 2, 3, 4$.**
+
+$$f(0) = 32\left(\frac{1}{2}\right)^0 = 32$$
+$$f(1) = 32\left(\frac{1}{2}\right)^1 = 16$$
+$$f(2) = 32\left(\frac{1}{2}\right)^2 = 8$$
+$$f(3) = 32\left(\frac{1}{2}\right)^3 = 4$$
+$$f(4) = 32\left(\frac{1}{2}\right)^4 = 2$$
+
+Grafik turun ke kanan → **peluruhan eksponensial**.

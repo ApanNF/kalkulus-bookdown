@@ -1,0 +1,36 @@
+---
+title: "Perbandingan Model Fungsi dan Konsep Limit Fungsi"
+author: "Kelompok 2 – Mata Kuliah Kalkulus"
+date: "Pertemuan Ke-3 dan Ke-4"
+site: bookdown::bookdown_site
+documentclass: book
+description: "Materi Kalkulus Kelompok 2 mencakup model fungsi linear, kuadrat, eksponensial, serta konsep limit fungsi dan perilaku fungsi di sekitar titik kritis."
+---
+
+# Pendahuluan {-}
+
+Selamat datang di materi **Perbandingan Model Fungsi dan Konsep Limit Fungsi**.
+
+Materi ini disusun untuk **Mata Kuliah Kalkulus**, Pertemuan Ke-3 dan Ke-4, oleh **Kelompok 2**.
+
+---
+
+## Anggota Kelompok {-}
+
+| No | Nama |
+|----|------|
+| 1  | Valencia Putri Noplita |
+| 2  | Apan Nurul Fadli |
+| 3  | Rifka Salsabila |
+
+---
+
+## Pokok Pembahasan {-}
+
+1. **Model Fungsi** – Linear, Kuadrat, dan Eksponensial Sederhana
+2. **Perilaku Fungsi** – Pertumbuhan dan Stabilitas Perubahan
+3. **Interpretasi Fungsi** sebagai Model Matematis
+4. **Konsep Dasar Limit Fungsi**
+5. **Titik Kritis Fungsi**
+6. **Representasi Limit**
+7. **Interpretasi Perilaku Fungsi** di Sekitar Titik Kritis

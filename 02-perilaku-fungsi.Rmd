@@ -1,0 +1,65 @@
+# Perilaku Fungsi
+
+## Definisi
+
+**Perilaku fungsi** adalah bagaimana nilai $f(x)$ berubah seiring $x$ bertambah.
+
+Terdapat 3 jenis perilaku fungsi:
+
+1. Fungsi Naik
+2. Fungsi Turun
+3. Fungsi Konstan
+
+---
+
+## Fungsi Naik
+
+Setiap $x$ bertambah, $f(x)$ ikut bertambah.
+
+> Jika nilai $f(x)$ selalu lebih besar dari sebelumnya, berarti fungsinya **naik**.
+
+**Contoh:** $f(x) = 2x + 1$
+
+| $x$ | $f(x) = 2x + 1$ |
+|-----|-----------------|
+| 1   | 3               |
+| 2   | 5               |
+| 3   | 7               |
+
+Karena $f(x)$ terus naik → **fungsi naik**.
+
+---
+
+## Fungsi Turun
+
+Setiap $x$ bertambah, $f(x)$ malah berkurang.
+
+> Jika nilai $f(x)$ selalu lebih kecil dari sebelumnya, berarti fungsinya **turun**.
+
+**Contoh:** $f(x) = -3x + 10$
+
+| $x$ | $f(x) = -3x + 10$ |
+|-----|-------------------|
+| 1   | 7                 |
+| 2   | 4                 |
+| 3   | 1                 |
+
+Karena $f(x)$ terus turun → **fungsi turun**.
+
+---
+
+## Fungsi Konstan
+
+Berapapun nilai $x$, $f(x)$ tidak berubah.
+
+> Jika nilai $f(x)$ tidak pernah berubah, berarti fungsinya **konstan (datar)**.
+
+**Contoh:** $f(x) = 5$
+
+| $x$    | $f(x) = 5$ |
+|--------|------------|
+| 1      | 5          |
+| 100    | 5          |
+| $-999$ | 5          |
+
+Nilai selalu sama → **fungsi konstan**.

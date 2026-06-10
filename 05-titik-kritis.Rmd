@@ -1,0 +1,100 @@
+# Titik Kritis Fungsi
+
+## Definisi
+
+**Titik kritis fungsi** adalah titik-titik pada domain fungsi di mana terjadi perubahan penting dalam perilaku fungsi, baik secara nilai, grafik, maupun definisi.
+
+Titik kritis memiliki 2 kategori utama:
+
+1. **Titik Tidak Terdefinisi** — fungsi tidak menghasilkan nilai real
+2. **Titik Diskontinuitas** — grafik fungsi terputus
+
+---
+
+## Titik Tidak Terdefinisi
+
+Titik tidak terdefinisi adalah nilai $x$ yang membuat fungsi tidak memiliki hasil karena terjadi operasi matematika yang tidak sah. Titik-titik ini **dikecualikan dari domain** fungsi.
+
+Tiga situasi umum:
+
+### 1. Pembagian dengan Nol
+
+$$f(x) = \frac{g(x)}{h(x)} \quad \text{dengan } \lim_{x \to a} h(x) = 0$$
+
+- Jika $\lim_{x \to a} g(x) \neq 0$, maka limit bisa tak hingga
+- Jika $\lim_{x \to a} g(x) = 0$, maka bentuknya $\frac{0}{0}$ → **tak tentu**
+
+### 2. Akar dari Bilangan Negatif (Domain Real)
+
+$$f(x) = \sqrt{g(x)} \quad \text{dengan } g(x) < 0$$
+
+### 3. Logaritma dari Bilangan $\leq 0$
+
+$$f(x) = \log(g(x)) \quad \text{dengan } g(x) \leq 0$$
+
+---
+
+## Titik Diskontinuitas
+
+**Diskontinu** artinya grafik fungsi terputus di suatu titik (tidak bisa digambar dengan satu tarikan garis).
+
+Secara matematis, diskontinuitas terjadi jika fungsi gagal memenuhi **salah satu** dari:
+
+1. Fungsi terdefinisi di titik tersebut
+2. Nilai limitnya ada
+3. Nilai limit sama dengan nilai fungsinya
+
+### Jenis 1 – Diskontinuitas Tak Hingga (*Infinite Discontinuity*)
+
+**Penyebab:** Limit mendekati $+\infty$ atau $-\infty$, biasanya karena pembagian dengan nol.
+
+**Grafik:** Membentuk **asimtot tegak**.
+
+**Contoh:**
+
+$$f(x) = \frac{1}{x}$$
+
+- Di $x = 0$, fungsi tidak terdefinisi
+- $\lim_{x \to 0^-} \frac{1}{x} = -\infty$
+- $\lim_{x \to 0^+} \frac{1}{x} = +\infty$
+- Limit **tidak ada** → terbentuk asimtot tegak di $x = 0$
+
+---
+
+### Jenis 2 – Diskontinuitas Removable (Lubang)
+
+**Penyebab:** Limit kiri = limit kanan (limitnya ada), tetapi fungsi tidak terdefinisi di titik tersebut (bentuk tak tentu $\frac{0}{0}$).
+
+**Grafik:** Membentuk **lubang** (*hole*).
+
+**Contoh:**
+
+$$\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$$
+
+Substitusi langsung: $\dfrac{4-4}{2-2} = \dfrac{0}{0}$ → bentuk tak tentu
+
+Faktorisasi:
+$$\frac{x^2 - 4}{x - 2} = \frac{(x-2)(x+2)}{x-2} = x + 2 \quad (x \neq 2)$$
+
+Substitusi $x = 2$:
+$$2 + 2 = 4 \implies \text{Limit} = 4$$
+
+Fungsi tidak terdefinisi di $x = 2$, namun limitnya ada → terbentuk **lubang** di titik $(2, 4)$.
+
+---
+
+### Jenis 3 – Diskontinuitas Lompatan (*Jump Discontinuity*)
+
+**Penyebab:** Limit kiri tidak sama dengan limit kanan.
+
+**Grafik:** Grafik **melompat** di titik tersebut.
+
+**Contoh:**
+
+$$f(x) = \begin{cases} 1 & x < 0 \\ 2 & x \geq 0 \end{cases}$$
+
+- $\lim_{x \to 0^-} f(x) = 1$
+- $\lim_{x \to 0^+} f(x) = 2$
+- Karena limit kiri $\neq$ limit kanan → terjadi **jump discontinuity** di $x = 0$
+
+Grafik melompat dari $y = 1$ ke $y = 2$ tepat di $x = 0$.

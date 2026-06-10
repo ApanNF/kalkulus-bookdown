@@ -1,0 +1,15 @@
+book_filename: "kalkulus-kelompok2"
+rmd_files: [
+  "index.Rmd",
+  "01-model-fungsi.Rmd",
+  "02-perilaku-fungsi.Rmd",
+  "03-interpretasi-model.Rmd",
+  "04-konsep-limit.Rmd",
+  "05-titik-kritis.Rmd",
+  "06-representasi-limit.Rmd",
+  "07-interpretasi-titik-kritis.Rmd"
+]
+output_dir: "docs"
+language:
+  ui:
+    chapter_name: "Bab "
