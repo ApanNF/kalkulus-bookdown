@@ -1,31 +1,74 @@
 ---
 title: "Perbandingan Model Fungsi dan Konsep Limit Fungsi"
-author: "Kelompok 2 – Mata Kuliah Kalkulus"
+author: "Kelompok 2 – Rekayasa Perangkat Lunak"
 date: "Pertemuan Ke-3 dan Ke-4"
 site: bookdown::bookdown_site
 documentclass: book
 description: "Materi Kalkulus Kelompok 2 mencakup model fungsi linear, kuadrat, eksponensial, serta konsep limit fungsi dan perilaku fungsi di sekitar titik kritis."
 ---
 
-# Pendahuluan {-}
+# Kata Pengantar {-}
 
-Selamat datang di materi **Perbandingan Model Fungsi dan Konsep Limit Fungsi**.
+<style>
+  h1, h2, h3, h4, h5, h6, .title, .author, .date, .section.level1 h1, .section.level2 h2 {
+    color: #000000 !important;
+  }
+</style>
 
-Materi ini disusun untuk **Mata Kuliah Kalkulus**, Pertemuan Ke-3 dan Ke-4, oleh **Kelompok 2**.
+Selamat datang di modul **"Kalkulus: Perbandingan Model Fungsi dan Konsep Limit Fungsi"**! Modul ini dirancang sebagai panduan komprehensif bagi siapa saja yang ingin memahami konsep dasar kalkulus yang esensial dalam dunia rekayasa perangkat lunak. Kalkulus membentuk dasar dari banyak analisis algoritma dan sistem yang kita kembangkan setiap hari, dan pemahaman yang kuat tentang dasar-dasar ini sangat penting bagi siapa saja yang ingin sukses di bidang ini.
+
+<img src="Sampul.png" style="display: block; margin: 30px auto; width: 100%; max-width: 800px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+
+---
+
+## Sasaran Pembaca {-}
+
+Modul ini ditujukan bagi mahasiswa semester 2 program studi **Rekayasa Perangkat Lunak** yang sedang menempuh mata kuliah Kalkulus, serta siapa saja yang ingin memperdalam fondasi matematika untuk analisis data, pengembangan algoritma, dan optimasi sistem.
 
 ---
 
 ## Anggota Kelompok {-}
 
-| No | Nama |
-|----|------|
-| 1  | Valencia Putri Noplita |
-| 2  | Apan Nurul Fadli |
-| 3  | Rifka Salsabila |
+Kami adalah mahasiswa semester 2 program studi **Rekayasa Perangkat Lunak** yang tergabung dalam Kelompok 2:
+
+| No | Nama | Peran / Fokus |
+|----|------|---------------|
+| 1  | Valencia Putri Noplita | Analis Model Fungsi |
+| 2  | Apan Nurul Fadli | Pengembang Konten Limit |
+| 3  | Rifka Salsabila | Ilustrasi & Grafik Numerik |
+
+---
+
+## Tentang Penulis {-}
+
+### Kelompok 2 RPL {-}
+
+<img src="penulis.png" class="author-img" alt="Foto Penulis">
+
+Modul ini disusun secara kolaboratif oleh anggota Kelompok 2. Sebagai mahasiswa **Rekayasa Perangkat Lunak**, kami percaya bahwa pemahaman matematika yang kuat, khususnya Kalkulus, adalah kunci untuk menjadi seorang *Software Engineer* yang handal dalam menyelesaikan masalah kompleks.
+
+Fokus kami dalam penyusunan ini adalah menyajikan materi yang teknis namun mudah dipahami, lengkap dengan visualisasi grafik yang relevan dengan implementasi logika pemrograman. Kami berharap modul ini dapat membantu rekan-rekan mahasiswa lainnya dalam menguasai konsep dasar fungsi dan limit.
+
+---
+
+## Ucapan Terima Kasih {-}
+
+Kami mengucapkan terima kasih yang sebesar-besarnya kepada:
+1. **Dosen Pengampu Mata Kuliah Kalkulus**, atas bimbingan, ilmu, dan arahan yang telah diberikan selama proses pembelajaran.
+2. **Rekan-rekan Mahasiswa RPL**, yang telah memberikan dukungan moral dan diskusi yang konstruktif.
+3. **Semua Pihak**, yang secara langsung maupun tidak langsung membantu dalam penyelesaian modul interaktif ini.
+
+---
+
+## Umpan Balik & Saran {-}
+
+Kami menyadari bahwa penyusunan modul ini masih memiliki banyak kekurangan. Oleh karena itu, kami sangat terbuka dan mengharapkan umpan balik, kritik, serta saran yang membangun dari para pembaca guna perbaikan dan pengembangan konten di masa mendatang.
 
 ---
 
 ## Pokok Pembahasan {-}
+
+Berikut adalah materi utama yang akan dibahas dalam buku ini:
 
 1. **Model Fungsi** – Linear, Kuadrat, dan Eksponensial Sederhana
 2. **Perilaku Fungsi** – Pertumbuhan dan Stabilitas Perubahan

@@ -20,7 +20,7 @@
   <meta name="twitter:description" content="Materi Kalkulus Kelompok 2 mencakup model fungsi linear, kuadrat, eksponensial, serta konsep limit fungsi dan perilaku fungsi di sekitar titik kritis." />
   
 
-<meta name="author" content="Kelompok 2 – Mata Kuliah Kalkulus" />
+<meta name="author" content="Kelompok 2 – Rekayasa Perangkat Lunak" />
 
 
 
@@ -72,12 +72,20 @@
       <nav role="navigation">
 
 <ul class="summary">
-<li><a href="./">📘 Kalkulus – Kelompok 2</a></li>
+<li class="toc-logo"><a href="./"><img src="Profil.png" alt="Profil Kelompok 2"></a></li>
+<li class="toc-title"><a href="./">Kalkulus Kelompok 2</a></li>
 
 <li class="divider"></li>
-<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Pendahuluan</a>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Kata Pengantar</a>
 <ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#sasaran-pembaca"><i class="fa fa-check"></i>Sasaran Pembaca</a></li>
 <li class="chapter" data-level="" data-path="index.html"><a href="index.html#anggota-kelompok"><i class="fa fa-check"></i>Anggota Kelompok</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#tentang-penulis"><i class="fa fa-check"></i>Tentang Penulis</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#kelompok-2-rpl"><i class="fa fa-check"></i>Kelompok 2 RPL</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#ucapan-terima-kasih"><i class="fa fa-check"></i>Ucapan Terima Kasih</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#umpan-balik-saran"><i class="fa fa-check"></i>Umpan Balik &amp; Saran</a></li>
 <li class="chapter" data-level="" data-path="index.html"><a href="index.html#pokok-pembahasan"><i class="fa fa-check"></i>Pokok Pembahasan</a></li>
 </ul></li>
 <li class="chapter" data-level="1" data-path="model-fungsi.html"><a href="model-fungsi.html"><i class="fa fa-check"></i><b>1</b> Model Fungsi</a>
@@ -196,42 +204,81 @@
             <section class="normal" id="section-">
 <div id="header">
 <h1 class="title">Perbandingan Model Fungsi dan Konsep Limit Fungsi</h1>
-<p class="author"><em>Kelompok 2 – Mata Kuliah Kalkulus</em></p>
+<p class="author"><em>Kelompok 2 – Rekayasa Perangkat Lunak</em></p>
 <p class="date"><em>Pertemuan Ke-3 dan Ke-4</em></p>
 </div>
-<div id="pendahuluan" class="section level1 unnumbered hasAnchor">
-<h1>Pendahuluan<a href="index.html#pendahuluan" class="anchor-section" aria-label="Anchor link to header"></a></h1>
-<p>Selamat datang di materi <strong>Perbandingan Model Fungsi dan Konsep Limit Fungsi</strong>.</p>
-<p>Materi ini disusun untuk <strong>Mata Kuliah Kalkulus</strong>, Pertemuan Ke-3 dan Ke-4, oleh <strong>Kelompok 2</strong>.</p>
+<div id="kata-pengantar" class="section level1 unnumbered hasAnchor">
+<h1>Kata Pengantar<a href="index.html#kata-pengantar" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<style>
+  h1, h2, h3, h4, h5, h6, .title, .author, .date, .section.level1 h1, .section.level2 h2 {
+    color: #000000 !important;
+  }
+</style>
+<p>Selamat datang di modul <strong>“Kalkulus: Perbandingan Model Fungsi dan Konsep Limit Fungsi”</strong>! Modul ini dirancang sebagai panduan komprehensif bagi siapa saja yang ingin memahami konsep dasar kalkulus yang esensial dalam dunia rekayasa perangkat lunak. Kalkulus membentuk dasar dari banyak analisis algoritma dan sistem yang kita kembangkan setiap hari, dan pemahaman yang kuat tentang dasar-dasar ini sangat penting bagi siapa saja yang ingin sukses di bidang ini.</p>
+<p><img src="Sampul.png" style="display: block; margin: 30px auto; width: 100%; max-width: 800px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);"></p>
 <hr />
+<div id="sasaran-pembaca" class="section level2 unnumbered hasAnchor">
+<h2>Sasaran Pembaca<a href="index.html#sasaran-pembaca" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Modul ini ditujukan bagi mahasiswa semester 2 program studi <strong>Rekayasa Perangkat Lunak</strong> yang sedang menempuh mata kuliah Kalkulus, serta siapa saja yang ingin memperdalam fondasi matematika untuk analisis data, pengembangan algoritma, dan optimasi sistem.</p>
+<hr />
+</div>
 <div id="anggota-kelompok" class="section level2 unnumbered hasAnchor">
 <h2>Anggota Kelompok<a href="index.html#anggota-kelompok" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Kami adalah mahasiswa semester 2 program studi <strong>Rekayasa Perangkat Lunak</strong> yang tergabung dalam Kelompok 2:</p>
 <table>
 <thead>
 <tr class="header">
 <th>No</th>
 <th>Nama</th>
+<th>Peran / Fokus</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>1</td>
 <td>Valencia Putri Noplita</td>
+<td>Analis Model Fungsi</td>
 </tr>
 <tr class="even">
 <td>2</td>
 <td>Apan Nurul Fadli</td>
+<td>Pengembang Konten Limit</td>
 </tr>
 <tr class="odd">
 <td>3</td>
 <td>Rifka Salsabila</td>
+<td>Ilustrasi &amp; Grafik Numerik</td>
 </tr>
 </tbody>
 </table>
 <hr />
 </div>
+<div id="tentang-penulis" class="section level2 unnumbered hasAnchor">
+<h2>Tentang Penulis<a href="index.html#tentang-penulis" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="kelompok-2-rpl" class="section level3 unnumbered hasAnchor">
+<h3>Kelompok 2 RPL<a href="index.html#kelompok-2-rpl" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="penulis.png" class="author-img" alt="Foto Penulis"></p>
+<p>Modul ini disusun secara kolaboratif oleh anggota Kelompok 2. Sebagai mahasiswa <strong>Rekayasa Perangkat Lunak</strong>, kami percaya bahwa pemahaman matematika yang kuat, khususnya Kalkulus, adalah kunci untuk menjadi seorang <em>Software Engineer</em> yang handal dalam menyelesaikan masalah kompleks.</p>
+<p>Fokus kami dalam penyusunan ini adalah menyajikan materi yang teknis namun mudah dipahami, lengkap dengan visualisasi grafik yang relevan dengan implementasi logika pemrograman. Kami berharap modul ini dapat membantu rekan-rekan mahasiswa lainnya dalam menguasai konsep dasar fungsi dan limit.</p>
+<hr />
+</div>
+</div>
+<div id="ucapan-terima-kasih" class="section level2 unnumbered hasAnchor">
+<h2>Ucapan Terima Kasih<a href="index.html#ucapan-terima-kasih" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Kami mengucapkan terima kasih yang sebesar-besarnya kepada:
+1. <strong>Dosen Pengampu Mata Kuliah Kalkulus</strong>, atas bimbingan, ilmu, dan arahan yang telah diberikan selama proses pembelajaran.
+2. <strong>Rekan-rekan Mahasiswa RPL</strong>, yang telah memberikan dukungan moral dan diskusi yang konstruktif.
+3. <strong>Semua Pihak</strong>, yang secara langsung maupun tidak langsung membantu dalam penyelesaian modul interaktif ini.</p>
+<hr />
+</div>
+<div id="umpan-balik-saran" class="section level2 unnumbered hasAnchor">
+<h2>Umpan Balik &amp; Saran<a href="index.html#umpan-balik-saran" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Kami menyadari bahwa penyusunan modul ini masih memiliki banyak kekurangan. Oleh karena itu, kami sangat terbuka dan mengharapkan umpan balik, kritik, serta saran yang membangun dari para pembaca guna perbaikan dan pengembangan konten di masa mendatang.</p>
+<hr />
+</div>
 <div id="pokok-pembahasan" class="section level2 unnumbered hasAnchor">
 <h2>Pokok Pembahasan<a href="index.html#pokok-pembahasan" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Berikut adalah materi utama yang akan dibahas dalam buku ini:</p>
 <ol style="list-style-type: decimal">
 <li><strong>Model Fungsi</strong> – Linear, Kuadrat, dan Eksponensial Sederhana</li>
 <li><strong>Perilaku Fungsi</strong> – Pertumbuhan dan Stabilitas Perubahan</li>

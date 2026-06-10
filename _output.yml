@@ -4,7 +4,8 @@ bookdown::gitbook:
   config:
     toc:
       before: |
-        <li><a href="./">📘 Kalkulus – Kelompok 2</a></li>
+        <li class="toc-logo"><a href="./"><img src="Profil.png" alt="Profil Kelompok 2"></a></li>
+        <li class="toc-title"><a href="./">Kalkulus Kelompok 2</a></li>
       after: |
         <li><a href="https://bookdown.org" target="blank">Built with bookdown</a></li>
     toolbar:
