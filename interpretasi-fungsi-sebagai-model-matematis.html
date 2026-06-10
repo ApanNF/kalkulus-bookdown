@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Bab 3 Interpretasi Fungsi sebagai Model Matematis | Perbandingan Model Fungsi dan Konsep Limit Fungsi</title>
+  <meta name="description" content="Materi Kalkulus Kelompok 2 mencakup model fungsi linear, kuadrat, eksponensial, serta konsep limit fungsi dan perilaku fungsi di sekitar titik kritis." />
+  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Bab 3 Interpretasi Fungsi sebagai Model Matematis | Perbandingan Model Fungsi dan Konsep Limit Fungsi" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="Materi Kalkulus Kelompok 2 mencakup model fungsi linear, kuadrat, eksponensial, serta konsep limit fungsi dan perilaku fungsi di sekitar titik kritis." />
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Bab 3 Interpretasi Fungsi sebagai Model Matematis | Perbandingan Model Fungsi dan Konsep Limit Fungsi" />
+  
+  <meta name="twitter:description" content="Materi Kalkulus Kelompok 2 mencakup model fungsi linear, kuadrat, eksponensial, serta konsep limit fungsi dan perilaku fungsi di sekitar titik kritis." />
+  
+
+<meta name="author" content="Kelompok 2 – Rekayasa Perangkat Lunak" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="perilaku-fungsi.html"/>
+<link rel="next" href="konsep-dasar-limit-fungsi.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li class="toc-logo"><a href="./"><img src="Profil.png" alt="Profil Kelompok 2"></a></li>
+<li class="toc-title"><a href="./">Kalkulus Kelompok 2</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Kata Pengantar</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#sasaran-pembaca"><i class="fa fa-check"></i>Sasaran Pembaca</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#anggota-kelompok"><i class="fa fa-check"></i>Anggota Kelompok</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#tentang-penulis"><i class="fa fa-check"></i>Tentang Penulis</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#kelompok-2-rpl"><i class="fa fa-check"></i>Kelompok 2 RPL</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#ucapan-terima-kasih"><i class="fa fa-check"></i>Ucapan Terima Kasih</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#umpan-balik-saran"><i class="fa fa-check"></i>Umpan Balik &amp; Saran</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#pokok-pembahasan"><i class="fa fa-check"></i>Pokok Pembahasan</a></li>
+</ul></li>
+<li class="chapter" data-level="1" data-path="model-fungsi.html"><a href="model-fungsi.html"><i class="fa fa-check"></i><b>1</b> Model Fungsi</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="model-fungsi.html"><a href="model-fungsi.html#definisi-model-fungsi"><i class="fa fa-check"></i><b>1.1</b> Definisi Model Fungsi</a></li>
+<li class="chapter" data-level="1.2" data-path="model-fungsi.html"><a href="model-fungsi.html#fungsi-linear"><i class="fa fa-check"></i><b>1.2</b> Fungsi Linear</a>
+<ul>
+<li class="chapter" data-level="1.2.1" data-path="model-fungsi.html"><a href="model-fungsi.html#definisi"><i class="fa fa-check"></i><b>1.2.1</b> Definisi</a></li>
+<li class="chapter" data-level="1.2.2" data-path="model-fungsi.html"><a href="model-fungsi.html#bentuk-umum"><i class="fa fa-check"></i><b>1.2.2</b> Bentuk Umum</a></li>
+<li class="chapter" data-level="1.2.3" data-path="model-fungsi.html"><a href="model-fungsi.html#cara-menggambar-grafik-fungsi-linear"><i class="fa fa-check"></i><b>1.2.3</b> Cara Menggambar Grafik Fungsi Linear</a></li>
+<li class="chapter" data-level="1.2.4" data-path="model-fungsi.html"><a href="model-fungsi.html#contoh-soal-1"><i class="fa fa-check"></i><b>1.2.4</b> Contoh Soal 1</a></li>
+<li class="chapter" data-level="1.2.5" data-path="model-fungsi.html"><a href="model-fungsi.html#contoh-soal-2"><i class="fa fa-check"></i><b>1.2.5</b> Contoh Soal 2</a></li>
+</ul></li>
+<li class="chapter" data-level="1.3" data-path="model-fungsi.html"><a href="model-fungsi.html#fungsi-kuadrat"><i class="fa fa-check"></i><b>1.3</b> Fungsi Kuadrat</a>
+<ul>
+<li class="chapter" data-level="1.3.1" data-path="model-fungsi.html"><a href="model-fungsi.html#definisi-1"><i class="fa fa-check"></i><b>1.3.1</b> Definisi</a></li>
+<li class="chapter" data-level="1.3.2" data-path="model-fungsi.html"><a href="model-fungsi.html#bentuk-umum-1"><i class="fa fa-check"></i><b>1.3.2</b> Bentuk Umum</a></li>
+<li class="chapter" data-level="1.3.3" data-path="model-fungsi.html"><a href="model-fungsi.html#sifat-grafik-fungsi-kuadrat"><i class="fa fa-check"></i><b>1.3.3</b> Sifat Grafik Fungsi Kuadrat</a></li>
+<li class="chapter" data-level="1.3.4" data-path="model-fungsi.html"><a href="model-fungsi.html#titik-puncak"><i class="fa fa-check"></i><b>1.3.4</b> Titik Puncak</a></li>
+<li class="chapter" data-level="1.3.5" data-path="model-fungsi.html"><a href="model-fungsi.html#contoh-soal-1-1"><i class="fa fa-check"></i><b>1.3.5</b> Contoh Soal 1</a></li>
+</ul></li>
+<li class="chapter" data-level="1.4" data-path="model-fungsi.html"><a href="model-fungsi.html#fungsi-eksponensial-sederhana"><i class="fa fa-check"></i><b>1.4</b> Fungsi Eksponensial Sederhana</a>
+<ul>
+<li class="chapter" data-level="1.4.1" data-path="model-fungsi.html"><a href="model-fungsi.html#definisi-2"><i class="fa fa-check"></i><b>1.4.1</b> Definisi</a></li>
+<li class="chapter" data-level="1.4.2" data-path="model-fungsi.html"><a href="model-fungsi.html#bentuk-umum-2"><i class="fa fa-check"></i><b>1.4.2</b> Bentuk Umum</a></li>
+<li class="chapter" data-level="1.4.3" data-path="model-fungsi.html"><a href="model-fungsi.html#jenis-grafik"><i class="fa fa-check"></i><b>1.4.3</b> Jenis Grafik</a></li>
+<li class="chapter" data-level="1.4.4" data-path="model-fungsi.html"><a href="model-fungsi.html#contoh-soal-1-pertumbuhan-a-1"><i class="fa fa-check"></i><b>1.4.4</b> Contoh Soal 1 – Pertumbuhan (<span class="math inline">\(a &gt; 1\)</span>)</a></li>
+<li class="chapter" data-level="1.4.5" data-path="model-fungsi.html"><a href="model-fungsi.html#contoh-soal-2-peluruhan-0-a-1"><i class="fa fa-check"></i><b>1.4.5</b> Contoh Soal 2 – Peluruhan (<span class="math inline">\(0 &lt; a &lt; 1\)</span>)</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="perilaku-fungsi.html"><a href="perilaku-fungsi.html"><i class="fa fa-check"></i><b>2</b> Perilaku Fungsi</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="perilaku-fungsi.html"><a href="perilaku-fungsi.html#definisi-3"><i class="fa fa-check"></i><b>2.1</b> Definisi</a></li>
+<li class="chapter" data-level="2.2" data-path="perilaku-fungsi.html"><a href="perilaku-fungsi.html#fungsi-naik"><i class="fa fa-check"></i><b>2.2</b> Fungsi Naik</a></li>
+<li class="chapter" data-level="2.3" data-path="perilaku-fungsi.html"><a href="perilaku-fungsi.html#fungsi-turun"><i class="fa fa-check"></i><b>2.3</b> Fungsi Turun</a></li>
+<li class="chapter" data-level="2.4" data-path="perilaku-fungsi.html"><a href="perilaku-fungsi.html#fungsi-konstan"><i class="fa fa-check"></i><b>2.4</b> Fungsi Konstan</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="interpretasi-fungsi-sebagai-model-matematis.html"><a href="interpretasi-fungsi-sebagai-model-matematis.html"><i class="fa fa-check"></i><b>3</b> Interpretasi Fungsi sebagai Model Matematis</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="interpretasi-fungsi-sebagai-model-matematis.html"><a href="interpretasi-fungsi-sebagai-model-matematis.html#fungsi-sebagai-model-matematis"><i class="fa fa-check"></i><b>3.1</b> Fungsi sebagai Model Matematis</a></li>
+<li class="chapter" data-level="3.2" data-path="interpretasi-fungsi-sebagai-model-matematis.html"><a href="interpretasi-fungsi-sebagai-model-matematis.html#konsep-perubahan-input-dan-output"><i class="fa fa-check"></i><b>3.2</b> Konsep Perubahan Input dan Output</a></li>
+<li class="chapter" data-level="3.3" data-path="interpretasi-fungsi-sebagai-model-matematis.html"><a href="interpretasi-fungsi-sebagai-model-matematis.html#contoh-soal-1-fungsi-linear"><i class="fa fa-check"></i><b>3.3</b> Contoh Soal 1 – Fungsi Linear</a></li>
+<li class="chapter" data-level="3.4" data-path="interpretasi-fungsi-sebagai-model-matematis.html"><a href="interpretasi-fungsi-sebagai-model-matematis.html#contoh-soal-2-fungsi-kuadrat"><i class="fa fa-check"></i><b>3.4</b> Contoh Soal 2 – Fungsi Kuadrat</a></li>
+<li class="chapter" data-level="3.5" data-path="interpretasi-fungsi-sebagai-model-matematis.html"><a href="interpretasi-fungsi-sebagai-model-matematis.html#contoh-soal-3-fungsi-eksponensial"><i class="fa fa-check"></i><b>3.5</b> Contoh Soal 3 – Fungsi Eksponensial</a></li>
+<li class="chapter" data-level="3.6" data-path="interpretasi-fungsi-sebagai-model-matematis.html"><a href="interpretasi-fungsi-sebagai-model-matematis.html#perbandingan-ketiga-model"><i class="fa fa-check"></i><b>3.6</b> Perbandingan Ketiga Model</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="konsep-dasar-limit-fungsi.html"><a href="konsep-dasar-limit-fungsi.html"><i class="fa fa-check"></i><b>4</b> Konsep Dasar Limit Fungsi</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="konsep-dasar-limit-fungsi.html"><a href="konsep-dasar-limit-fungsi.html#definisi-4"><i class="fa fa-check"></i><b>4.1</b> Definisi</a></li>
+<li class="chapter" data-level="4.2" data-path="konsep-dasar-limit-fungsi.html"><a href="konsep-dasar-limit-fungsi.html#syarat-limit-ada"><i class="fa fa-check"></i><b>4.2</b> Syarat Limit Ada</a></li>
+<li class="chapter" data-level="4.3" data-path="konsep-dasar-limit-fungsi.html"><a href="konsep-dasar-limit-fungsi.html#jenis-jenis-limit"><i class="fa fa-check"></i><b>4.3</b> Jenis-Jenis Limit</a>
+<ul>
+<li class="chapter" data-level="4.3.1" data-path="konsep-dasar-limit-fungsi.html"><a href="konsep-dasar-limit-fungsi.html#a.-limit-kiri"><i class="fa fa-check"></i><b>4.3.1</b> a. Limit Kiri</a></li>
+<li class="chapter" data-level="4.3.2" data-path="konsep-dasar-limit-fungsi.html"><a href="konsep-dasar-limit-fungsi.html#b.-limit-kanan"><i class="fa fa-check"></i><b>4.3.2</b> b. Limit Kanan</a></li>
+<li class="chapter" data-level="4.3.3" data-path="konsep-dasar-limit-fungsi.html"><a href="konsep-dasar-limit-fungsi.html#c.-limit-tak-hingga"><i class="fa fa-check"></i><b>4.3.3</b> c. Limit Tak Hingga</a></li>
+</ul></li>
+<li class="chapter" data-level="4.4" data-path="konsep-dasar-limit-fungsi.html"><a href="konsep-dasar-limit-fungsi.html#limit-tidak-ada"><i class="fa fa-check"></i><b>4.4</b> Limit Tidak Ada</a></li>
+</ul></li>
+<li class="chapter" data-level="5" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html"><i class="fa fa-check"></i><b>5</b> Titik Kritis Fungsi</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html#definisi-5"><i class="fa fa-check"></i><b>5.1</b> Definisi</a></li>
+<li class="chapter" data-level="5.2" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html#titik-tidak-terdefinisi"><i class="fa fa-check"></i><b>5.2</b> Titik Tidak Terdefinisi</a>
+<ul>
+<li class="chapter" data-level="5.2.1" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html#pembagian-dengan-nol"><i class="fa fa-check"></i><b>5.2.1</b> 1. Pembagian dengan Nol</a></li>
+<li class="chapter" data-level="5.2.2" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html#akar-dari-bilangan-negatif-domain-real"><i class="fa fa-check"></i><b>5.2.2</b> 2. Akar dari Bilangan Negatif (Domain Real)</a></li>
+<li class="chapter" data-level="5.2.3" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html#logaritma-dari-bilangan-leq-0"><i class="fa fa-check"></i><b>5.2.3</b> 3. Logaritma dari Bilangan <span class="math inline">\(\leq 0\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="5.3" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html#titik-diskontinuitas"><i class="fa fa-check"></i><b>5.3</b> Titik Diskontinuitas</a>
+<ul>
+<li class="chapter" data-level="5.3.1" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html#jenis-1-diskontinuitas-tak-hingga-infinite-discontinuity"><i class="fa fa-check"></i><b>5.3.1</b> Jenis 1 – Diskontinuitas Tak Hingga (<em>Infinite Discontinuity</em>)</a></li>
+<li class="chapter" data-level="5.3.2" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html#jenis-2-diskontinuitas-removable-lubang"><i class="fa fa-check"></i><b>5.3.2</b> Jenis 2 – Diskontinuitas Removable (Lubang)</a></li>
+<li class="chapter" data-level="5.3.3" data-path="titik-kritis-fungsi.html"><a href="titik-kritis-fungsi.html#jenis-3-diskontinuitas-lompatan-jump-discontinuity"><i class="fa fa-check"></i><b>5.3.3</b> Jenis 3 – Diskontinuitas Lompatan (<em>Jump Discontinuity</em>)</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="representasi-limit-fungsi.html"><a href="representasi-limit-fungsi.html"><i class="fa fa-check"></i><b>6</b> Representasi Limit Fungsi</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="representasi-limit-fungsi.html"><a href="representasi-limit-fungsi.html#representasi-aljabar"><i class="fa fa-check"></i><b>6.1</b> Representasi Aljabar</a>
+<ul>
+<li class="chapter" data-level="6.1.1" data-path="representasi-limit-fungsi.html"><a href="representasi-limit-fungsi.html#a.-limit-kiri-1"><i class="fa fa-check"></i><b>6.1.1</b> a. Limit Kiri</a></li>
+<li class="chapter" data-level="6.1.2" data-path="representasi-limit-fungsi.html"><a href="representasi-limit-fungsi.html#b.-limit-kanan-1"><i class="fa fa-check"></i><b>6.1.2</b> b. Limit Kanan</a></li>
+<li class="chapter" data-level="6.1.3" data-path="representasi-limit-fungsi.html"><a href="representasi-limit-fungsi.html#c.-limit-tak-hingga-1"><i class="fa fa-check"></i><b>6.1.3</b> c. Limit Tak Hingga</a></li>
+</ul></li>
+<li class="chapter" data-level="6.2" data-path="representasi-limit-fungsi.html"><a href="representasi-limit-fungsi.html#representasi-tabel"><i class="fa fa-check"></i><b>6.2</b> Representasi Tabel</a></li>
+<li class="chapter" data-level="6.3" data-path="representasi-limit-fungsi.html"><a href="representasi-limit-fungsi.html#representasi-grafik"><i class="fa fa-check"></i><b>6.3</b> Representasi Grafik</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html"><a href="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html"><i class="fa fa-check"></i><b>7</b> Interpretasi Perilaku Fungsi di Sekitar Titik Kritis</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html"><a href="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html#definisi-6"><i class="fa fa-check"></i><b>7.1</b> Definisi</a></li>
+<li class="chapter" data-level="7.2" data-path="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html"><a href="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html#jenis-jenis-perilaku-fungsi-di-titik-kritis"><i class="fa fa-check"></i><b>7.2</b> Jenis-Jenis Perilaku Fungsi di Titik Kritis</a>
+<ul>
+<li class="chapter" data-level="7.2.1" data-path="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html"><a href="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html#perilaku-stabil-limit-hingga"><i class="fa fa-check"></i><b>7.2.1</b> 1. Perilaku Stabil (Limit Hingga)</a></li>
+<li class="chapter" data-level="7.2.2" data-path="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html"><a href="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html#perilaku-meledak-limit-tak-hingga"><i class="fa fa-check"></i><b>7.2.2</b> 2. Perilaku Meledak (Limit Tak Hingga)</a></li>
+<li class="chapter" data-level="7.2.3" data-path="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html"><a href="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html#perilaku-tidak-konsisten-limit-tidak-ada"><i class="fa fa-check"></i><b>7.2.3</b> 3. Perilaku Tidak Konsisten (Limit Tidak Ada)</a></li>
+</ul></li>
+<li class="chapter" data-level="7.3" data-path="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html"><a href="interpretasi-perilaku-fungsi-di-sekitar-titik-kritis.html#ringkasan-perbandingan"><i class="fa fa-check"></i><b>7.3</b> Ringkasan Perbandingan</a></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://bookdown.org" target="blank">Built with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Perbandingan Model Fungsi dan Konsep Limit Fungsi</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="interpretasi-fungsi-sebagai-model-matematis" class="section level1 hasAnchor" number="3">
+<h1><span class="header-section-number">Bab 3</span> Interpretasi Fungsi sebagai Model Matematis<a href="interpretasi-fungsi-sebagai-model-matematis.html#interpretasi-fungsi-sebagai-model-matematis" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<div id="fungsi-sebagai-model-matematis" class="section level2 hasAnchor" number="3.1">
+<h2><span class="header-section-number">3.1</span> Fungsi sebagai Model Matematis<a href="interpretasi-fungsi-sebagai-model-matematis.html#fungsi-sebagai-model-matematis" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Fungsi sebagai model matematis</strong> adalah aturan yang menghubungkan input dan output untuk menggambarkan suatu fenomena secara matematis.</p>
+</div>
+<div id="konsep-perubahan-input-dan-output" class="section level2 hasAnchor" number="3.2">
+<h2><span class="header-section-number">3.2</span> Konsep Perubahan Input dan Output<a href="interpretasi-fungsi-sebagai-model-matematis.html#konsep-perubahan-input-dan-output" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Perubahan input:
+<span class="math display">\[\Delta x = x_2 - x_1\]</span></p>
+<p>Perubahan output:
+<span class="math display">\[\Delta y = f(x_2) - f(x_1)\]</span></p>
+<hr />
+</div>
+<div id="contoh-soal-1-fungsi-linear" class="section level2 hasAnchor" number="3.3">
+<h2><span class="header-section-number">3.3</span> Contoh Soal 1 – Fungsi Linear<a href="interpretasi-fungsi-sebagai-model-matematis.html#contoh-soal-1-fungsi-linear" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Diketahui fungsi linear <span class="math inline">\(F(x) = 2x + 3\)</span>. Hitung perubahan output setiap kenaikan nilai <span class="math inline">\(x\)</span> untuk <span class="math inline">\(x = 1, 2, 3, 4, 5\)</span>.</strong></p>
+<p><strong>Hitung nilai fungsi:</strong></p>
+<p><span class="math display">\[F(1) = 2(1) + 3 = 5\]</span>
+<span class="math display">\[F(2) = 2(2) + 3 = 7\]</span>
+<span class="math display">\[F(3) = 2(3) + 3 = 9\]</span>
+<span class="math display">\[F(4) = 2(4) + 3 = 11\]</span>
+<span class="math display">\[F(5) = 2(5) + 3 = 13\]</span></p>
+<p><strong>Tabel perubahan:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th><span class="math inline">\(x\)</span></th>
+<th><span class="math inline">\(F(x)\)</span></th>
+<th><span class="math inline">\(\Delta y\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>5</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>7</td>
+<td><span class="math inline">\(+2\)</span></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>9</td>
+<td><span class="math inline">\(+2\)</span></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>11</td>
+<td><span class="math inline">\(+2\)</span></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>13</td>
+<td><span class="math inline">\(+2\)</span></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Kesimpulan:</strong> Pada fungsi linear, perubahan output <strong>konstan</strong> (+2) setiap kenaikan <span class="math inline">\(x\)</span> sebesar 1.</p>
+</blockquote>
+<hr />
+</div>
+<div id="contoh-soal-2-fungsi-kuadrat" class="section level2 hasAnchor" number="3.4">
+<h2><span class="header-section-number">3.4</span> Contoh Soal 2 – Fungsi Kuadrat<a href="interpretasi-fungsi-sebagai-model-matematis.html#contoh-soal-2-fungsi-kuadrat" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Diketahui fungsi kuadrat <span class="math inline">\(F(x) = x^2\)</span>. Hitung perubahan output setiap kenaikan nilai <span class="math inline">\(x\)</span>.</strong></p>
+<p><span class="math display">\[f(1) = 1^2 = 1\]</span>
+<span class="math display">\[f(2) = 2^2 = 4\]</span>
+<span class="math display">\[f(3) = 3^2 = 9\]</span>
+<span class="math display">\[f(4) = 4^2 = 16\]</span>
+<span class="math display">\[f(5) = 5^2 = 25\]</span></p>
+<p><strong>Tabel perubahan:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th><span class="math inline">\(x\)</span></th>
+<th><span class="math inline">\(F(x)\)</span></th>
+<th><span class="math inline">\(\Delta y\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>1</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>4</td>
+<td><span class="math inline">\(+3\)</span></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>9</td>
+<td><span class="math inline">\(+5\)</span></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>16</td>
+<td><span class="math inline">\(+7\)</span></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>25</td>
+<td><span class="math inline">\(+9\)</span></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Kesimpulan:</strong> Pada fungsi kuadrat, perubahan output <strong>semakin besar</strong> (tidak konstan) setiap kenaikan <span class="math inline">\(x\)</span>.</p>
+</blockquote>
+<hr />
+</div>
+<div id="contoh-soal-3-fungsi-eksponensial" class="section level2 hasAnchor" number="3.5">
+<h2><span class="header-section-number">3.5</span> Contoh Soal 3 – Fungsi Eksponensial<a href="interpretasi-fungsi-sebagai-model-matematis.html#contoh-soal-3-fungsi-eksponensial" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Diketahui fungsi eksponensial <span class="math inline">\(F(x) = 2^x\)</span>. Hitung perubahan output setiap kenaikan nilai <span class="math inline">\(x\)</span>.</strong></p>
+<p><span class="math display">\[f(1) = 2^1 = 2\]</span>
+<span class="math display">\[f(2) = 2^2 = 4\]</span>
+<span class="math display">\[f(3) = 2^3 = 8\]</span>
+<span class="math display">\[f(4) = 2^4 = 16\]</span>
+<span class="math display">\[f(5) = 2^5 = 32\]</span></p>
+<p><strong>Tabel perubahan:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th><span class="math inline">\(x\)</span></th>
+<th><span class="math inline">\(F(x)\)</span></th>
+<th><span class="math inline">\(\Delta y\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>2</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>4</td>
+<td><span class="math inline">\(+2\)</span></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>8</td>
+<td><span class="math inline">\(+4\)</span></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>16</td>
+<td><span class="math inline">\(+8\)</span></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>32</td>
+<td><span class="math inline">\(+16\)</span></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Kesimpulan:</strong> Pada fungsi eksponensial, perubahan output <strong>berlipat ganda</strong> — pertumbuhan paling cepat di antara ketiga model fungsi.</p>
+</blockquote>
+<hr />
+</div>
+<div id="perbandingan-ketiga-model" class="section level2 hasAnchor" number="3.6">
+<h2><span class="header-section-number">3.6</span> Perbandingan Ketiga Model<a href="interpretasi-fungsi-sebagai-model-matematis.html#perbandingan-ketiga-model" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<table>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>Pola <span class="math inline">\(\Delta y\)</span></th>
+<th>Karakteristik</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Linear</td>
+<td>Konstan</td>
+<td>Pertumbuhan seragam</td>
+</tr>
+<tr class="even">
+<td>Kuadrat</td>
+<td>Semakin besar (bertahap)</td>
+<td>Pertumbuhan akselerasi</td>
+</tr>
+<tr class="odd">
+<td>Eksponensial</td>
+<td>Berlipat ganda</td>
+<td>Pertumbuhan sangat cepat</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="perilaku-fungsi.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="konsep-dasar-limit-fungsi.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": false,
+    "twitter": false,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  },
+  "toolbar": {
+    "position": "fixed"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>
